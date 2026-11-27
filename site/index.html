@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="AI for Science 2023-11—2026-11 三年复盘：30 个关键项目、行业格局与趋势判断。">
+  <title>AI4S 三年复盘 · 2023-11—2026-11</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到主内容</a>
+  <div class="app">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true">A4</div>
+        <div>
+          <div class="brand-name">AI4S 三年复盘</div>
+          <div class="brand-sub">项目 · 格局 · 趋势</div>
+        </div>
+      </div>
+      <nav class="nav" id="nav" aria-label="主导航"></nav>
+      <div class="sidebar-foot">
+        <div class="local-badge"><span class="dot"></span>本地运行</div>
+        <div id="buildTime">—</div>
+        <button class="icon-btn" id="themeToggle" type="button" aria-label="切换明暗主题">◐ 切换主题</button>
+      </div>
+    </aside>
+    <main class="main" id="main">
+      <header class="topbar">
+        <div>
+          <div class="eyebrow" id="pageEyebrow">AI4S 三年复盘</div>
+          <h1 id="pageTitle">总览</h1>
+        </div>
+        <div class="top-actions">
+          <label class="search">
+            <span class="search-icon" aria-hidden="true">⌕</span>
+            <input id="globalSearch" type="search" placeholder="搜索项目、赛道、角色…" autocomplete="off" aria-label="搜索">
+          </label>
+        </div>
+      </header>
+      <div id="view" class="view" aria-live="polite">
+        <div class="card empty">正在加载数据…</div>
+      </div>
+      <footer class="foot">
+        <span>本地运行 · 公开免费信息 · 不构成投资建议</span>
+        <span id="footMeta"></span>
+      </footer>
+    </main>
+  </div>
+  <div id="tooltip" class="tooltip" role="status" aria-live="polite"></div>
+  <div id="drawerBackdrop" class="drawer-backdrop" hidden></div>
+  <aside id="drawer" class="drawer" aria-hidden="true" aria-label="详情面板"></aside>
+  <script src="charts.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

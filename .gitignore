@@ -1,0 +1,31 @@
+# 密钥：永不提交
+.env
+.env.*
+!.env.example
+
+# 原始/结构化数据
+data/
+logs/
+*.sqlite
+*.sqlite3
+*.db
+
+# 站点生成数据（可由 scripts/build_site.py 重建）
+site/data.json
+
+# Python（后续开发用）
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# 本地工具
+.DS_Store
+.idea/
+.vscode/
+
+# 如报告/备忘录含敏感信息，取消注释以下行
+# reports/
+# memos/
+# profiles/
+archive/
