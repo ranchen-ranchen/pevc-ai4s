@@ -17,7 +17,7 @@ key_findings:
 
 # AI for Science 三年复盘（2023-11—2026-11）
 
-> 本报告替代旧版“每日 15:00 日报”。旧日报与反馈流程已归档到 [archive/daily/](../archive/daily/)。方法与选取标准见 [METHODOLOGY.md](../docs/METHODOLOGY.md)，30 个项目见 [PROJECTS_3Y.md](../docs/PROJECTS_3Y.md)，格局与趋势见 [LANDSCAPE_3Y.md](../docs/LANDSCAPE_3Y.md)，投资含义见 [THESIS_3Y.md](../docs/THESIS_3Y.md)。
+> 本报告替代旧版“每日 15:00 日报”。旧日报与反馈流程已归档并在本地保留（不随公开仓库发布）。方法与选取标准见 [METHODOLOGY.md](../docs/METHODOLOGY.md)，30 个项目见 [PROJECTS_3Y.md](../docs/PROJECTS_3Y.md)，格局与趋势见 [LANDSCAPE_3Y.md](../docs/LANDSCAPE_3Y.md)，投资含义见 [THESIS_3Y.md](../docs/THESIS_3Y.md)。
 
 ## 1. 执行摘要
 

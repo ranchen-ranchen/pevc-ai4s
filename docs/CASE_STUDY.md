@@ -84,7 +84,7 @@ AI4S 的信息很分散：融资、论文、临床、专利、政策、实验室
 2. 接 1 个真实数据源（arXiv/ClinicalTrials/一家中文媒体）做最小管道，证明“从源到页面”的链路。
 3. 加用户反馈/收藏/导出 PDF；补移动端与 Chrome/Safari 回归。
 4. 把模拟基金参数做成一键切换（真实基金/演示基金）。
-5. 加 CI、依赖锁定、`.env.example`、LICENSE。
+5. 加贡献/安全说明；CI、依赖锁定、LICENSE 已补。
 
 ## 9. 运行
 
@@ -94,6 +94,6 @@ bash scripts/serve.sh
 # http://localhost:8000
 ```
 
-> 演示模式说明：公开信息 + 模拟基金参数；不展示 `.env`、真实基金/LP/未公开交易；不构成投资建议。
+> 演示模式说明：公开信息 + 模拟基金参数；不展示 `.env`、真实基金/LP/未公开交易；不构成投资建议。完整免责声明见 [DISCLAIMER.md](../DISCLAIMER.md)。
 
 演示脚本见 [DEMO_SCRIPT.md](DEMO_SCRIPT.md)。

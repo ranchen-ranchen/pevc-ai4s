@@ -27,5 +27,8 @@ __pycache__/
 # 如报告/备忘录含敏感信息，取消注释以下行
 # reports/
 # memos/
-# profiles/
+
+# 人物/实验室 profile 默认不入库（含个人信息风险）；如需公开，先脱敏
+profiles/
+
 archive/

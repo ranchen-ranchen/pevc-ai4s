@@ -1,8 +1,15 @@
 # AI4S Three-Year Retrospective (Nov 2023 – Nov 2026)
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![CI](https://github.com/ranchen-ranchen/pevc-ai4s/actions/workflows/ci.yml/badge.svg)](https://github.com/ranchen-ranchen/pevc-ai4s/actions/workflows/ci.yml)
+
 An early-stage investment research project on AI for Science (AI4S). It replaces the former daily 15:00 briefing with a curated retrospective of public information: 30 key projects, explicit selection criteria, an industry landscape, and investment implications.
 
 > **Thesis in one sentence:** AI4S has moved from "model capability" narratives to a race for **proprietary data + experimental loops + verifiable customer/clinical evidence**. Long-term value will not belong to the strongest model, but to companies that turn data, experimental throughput, and validation into compounding assets. Capital pricing currently runs ahead of scientific validation; the next 12–24 months are the clinical/order delivery test for the sector.
+
+## 中文简介
+
+AI4S 三年复盘：把 2023-11 至 2026-11 的公开信息整理成 30 个关键项目、5 份中国 deep dive、10 个项目 watchlist、10 个趋势判断，以及一套可解释的筛选与证据标准，并用本地静态 dashboard 展示。公开信息 + 模拟基金参数；不构成投资建议。详见 [Case Study](docs/CASE_STUDY.md)、[方法与标准](docs/METHODOLOGY.md) 和 [免责声明](DISCLAIMER.md)。
 
 ## Quick start
 
@@ -68,6 +75,10 @@ reports/                Main retrospective report
 memos/                  Five China deep dives
 site/                   HTML/CSS/JS dashboard
 tests/                  Pytest validation tests
+.github/                CI workflow
+LICENSE                 MIT license
+DISCLAIMER.md           Research/investment disclaimer
+CONTRIBUTING.md         Source/correction policy
 archive/daily/          Archived daily-briefing workflow (local only; not tracked)
 ```
 
@@ -82,6 +93,7 @@ v1.0 is frozen: project scores, trend calls, and failure cases are not updated q
 - Fund parameters are simulated (RMB 500 million fund). They are not a real fund, nor investment advice.
 - Known biases: free-source coverage, survivor bias, unverified company/media claims, and 2026 deals still in progress. There is no real-time data pipeline.
 - Do not commit `.env` files, API keys, or other secrets. The site does not read them.
+- See [DISCLAIMER.md](DISCLAIMER.md) for the full research/investment disclaimer.
 
 ## Next steps
 
@@ -89,6 +101,14 @@ v1.0 is frozen: project scores, trend calls, and failure cases are not updated q
 2. Track the ten watchlist companies and update on material events.
 3. Replace the simulated fund parameters with real ones when available; only Section 0 of the Thesis needs to change.
 4. Keep the v1.0 scores and trend calls frozen until new evidence justifies a revision.
+
+## Contributing
+
+Corrections with sources are welcome; see [CONTRIBUTING.md](CONTRIBUTING.md). Do not open a public issue for secrets or sensitive personal data; use GitHub's private security advisory.
+
+## License
+
+Code and original content are released under the [MIT License](LICENSE). Third-party source articles remain the property of their publishers; bundled fonts are under the SIL Open Font License 1.1 (see [site/fonts/OFL.txt](site/fonts/OFL.txt)). See [DISCLAIMER.md](DISCLAIMER.md) for the research/investment disclaimer.
 
 ---
 

@@ -1,3 +1,10 @@
+Copyright 2014-2021 Adobe (http://www.adobe.com/),
+with Reserved Font Name 'Source'.
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+https://openfontlicense.org
+
 SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
 -———————————————————————
 PREAMBLE
@@ -68,15 +75,3 @@ INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
 DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
 FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
 OTHER DEALINGS IN THE FONT SOFTWARE.
-Last updated on 9 November 2026
-The SIL Open Font License is maintained by Victor Gaultney and Nicolas Spalinger.
-Contact us
-.
-This site is Copyright © 2005–2026
-SIL Global (sil.org)
-|
-Privacy policy
-|
-Colophon
-|
-Site map

@@ -94,7 +94,7 @@ PORT=8001 bash scripts/serve.sh
 > `serve.sh` 会先执行一次构建，再启动静态服务器。  
 > 不要直接双击 `site/index.html`；浏览器会因为 `fetch(data.json)` 的本地文件限制而加载失败。
 >
-> 安全提示：`python3 -m http.server` 默认监听所有网卡。只在可信网络演示；如果只在本机看，可手动运行 `python3 -m http.server 8000 --directory site --bind 127.0.0.1`。
+> 安全提示：`serve.sh` 默认只绑定 `127.0.0.1`。如需局域网演示，使用 `BIND=0.0.0.0 bash scripts/serve.sh`，并只在可信网络使用。
 
 ## 6. 第一次打开看什么
 
