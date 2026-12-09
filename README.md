@@ -3,13 +3,9 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![CI](https://github.com/ranchen-ranchen/pevc-ai4s/actions/workflows/ci.yml/badge.svg)](https://github.com/ranchen-ranchen/pevc-ai4s/actions/workflows/ci.yml)
 
-An early-stage investment research project on AI for Science (AI4S). It replaces the former daily 15:00 briefing with a curated retrospective of public information: 30 key projects, explicit selection criteria, an industry landscape, and investment implications.
+An early-stage AI-for-Science investment research project built from public information: 30 key projects, explicit selection criteria, an industry landscape, and investment implications.
 
-> **Thesis in one sentence:** AI4S has moved from "model capability" narratives to a race for **proprietary data + experimental loops + verifiable customer/clinical evidence**. Long-term value will not belong to the strongest model, but to companies that turn data, experimental throughput, and validation into compounding assets. Capital pricing currently runs ahead of scientific validation; the next 12–24 months are the clinical/order delivery test for the sector.
-
-## 中文简介
-
-AI4S 三年复盘：把 2023-11 至 2026-11 的公开信息整理成 30 个关键项目、5 份中国 deep dive、10 个项目 watchlist、10 个趋势判断，以及一套可解释的筛选与证据标准，并用本地静态 dashboard 展示。公开信息 + 模拟基金参数；不构成投资建议。详见 [Case Study](docs/CASE_STUDY.md)、[方法与标准](docs/METHODOLOGY.md) 和 [免责声明](DISCLAIMER.md)。
+> **Thesis:** Long-term value belongs to companies that turn proprietary data, experimental throughput, and validation into compounding assets — not to the strongest model. Capital pricing currently runs ahead of scientific validation; the next 12–24 months are the clinical/order delivery test.
 
 ## Quick start
 
@@ -29,86 +25,50 @@ python3 -m pip install -r requirements-dev.txt
 python3 -m pytest -q
 ```
 
-Open the site through the local HTTP server, not by double-clicking `site/index.html`. The build validates the Markdown content and exits non-zero if required sections, projects, or counts are missing.
+Open the site through the local server, not by double-clicking `site/index.html`. The build validates required sections, projects, and counts, and exits non-zero on missing content.
 
-## What's inside
+## Contents
 
-- **30 key projects** — 15 China / 15 global; Bio 13 / Materials 9 / Cross 8.
-- **8 technical milestones** — GNoME/A-Lab, AlphaFold 3, ESM3, the 2024 Nobel Prize in Chemistry, AF3 open source/Boltz, MatterGen, Rentosertib Phase IIa, and AI Scientist/agents.
-- **10 trend calls** — each with evidence, counter-evidence, investment implications, and signals to watch.
-- **Thesis v2.1** — simulated fund parameters, Bio/Materials/Cross must-haves, red flags, and stage discipline.
-- **5 China deep dives** — INFevo, GeneSight, Deep Principle, Deep Material, QuikTech.
-- **10-company watchlist** — event-driven tracking, not an investable list.
+- **30 projects** — 15 China / 15 global; Bio 13 / Materials 9 / Cross 8.
+- **8 technical milestones, 10 trend calls, Thesis v2.1** — simulated fund parameters, must-haves, red flags, and stage discipline.
+- **5 China deep dives + 10-company watchlist** — event-driven tracking, not an investable list.
+- **Documents (in Chinese):** [main report](reports/2026-11-27-ai4s-3y-retrospective.md) · [methodology](docs/METHODOLOGY.md) · [projects](docs/PROJECTS_3Y.md) · [landscape & trends](docs/LANDSCAPE_3Y.md) · [thesis](docs/THESIS_3Y.md) · [deep dives](memos/README.md) · [watchlist](docs/WATCHLIST_3Y.md) · [data sources](docs/DATA_SOURCES.md)
+- **Reviewers:** [case study](docs/CASE_STUDY.md) · [demo script](docs/DEMO_SCRIPT.md) · [getting started](docs/GETTING_STARTED.md)
 
-## Documentation
+## Dashboard
 
-Detailed research documents are in Chinese. Start with:
+The site is a static single-page app. Markdown in `docs/`, `reports/`, and `memos/` is converted to `site/data.json`; the browser reads only that JSON. There is no backend, database, or external request. It has 9 views, filters/search, dependency-free SVG charts with table views, dark/light themes, and local fonts.
 
-| Document | Content |
-|---|---|
-| [Main report](reports/2026-11-27-ai4s-3y-retrospective.md) | Executive summary, key projects, landscape, trends, next steps |
-| [Methodology](docs/METHODOLOGY.md) | Time window, gates, scoring, roles, evidence levels, exclusions |
-| [30 projects](docs/PROJECTS_3Y.md) | Project table, technical milestones, unselected watchlist |
-| [Landscape & trends](docs/LANDSCAPE_3Y.md) | Timeline, capital/technology/commercial landscape, China vs global, 10 trend calls |
-| [Thesis v2.1](docs/THESIS_3Y.md) | Simulated fund parameters, investment thesis, must-haves, red flags, valuation discipline |
-| [Deep dives](memos/README.md) | Five China company deep dives |
-| [Watchlist](docs/WATCHLIST_3Y.md) | Ten companies, key signals, next actions |
-| [Data sources](docs/DATA_SOURCES.md) | Free public sources, evidence rules, coverage gaps, update cadence |
+## Scope and caveats
 
-For reviewers: [one-page case study](docs/CASE_STUDY.md), [5–7 minute demo script](docs/DEMO_SCRIPT.md), and [getting-started guide](docs/GETTING_STARTED.md).
-
-## Local dashboard
-
-The site is a static single-page app. Markdown files in `docs/`, `reports/`, and `memos/` are converted into `site/data.json`; the browser reads only that JSON. There is no backend, database, or external request.
-
-- 9 views: Overview, Report, Projects, Deep Dives, Watchlist, Landscape, Methodology, Thesis, Sources.
-- Interactive filters and search, dependency-free SVG charts with table views, dark/light themes, and local fonts.
-- `site/data.json` is generated by the build; do not edit it manually.
+- Public, free, traceable sources only; no paid databases or login-walled content.
+- Amounts and dates follow public sources; undisclosed data is marked, and rumors stay in the watchlist.
+- Fund parameters are simulated (RMB 500 million fund); this is not a real fund or investment advice.
+- Known biases: free-source coverage, survivor bias, unverified company/media claims, and 2026 deals still in progress. There is no real-time data pipeline.
+- v1.0 is frozen; updates are event-driven via the [watchlist](docs/WATCHLIST_3Y.md).
+- Do not commit `.env` files, API keys, or other secrets. The site does not read them.
+- See [DISCLAIMER.md](DISCLAIMER.md) for the full research/investment disclaimer.
 
 ## Repository layout
 
 ```text
-scripts/build_site.py   Markdown -> site/data.json with validation
-scripts/serve.sh        Build and serve the static site locally
-docs/                   Methodology, projects, landscape, thesis, watchlist, sources
-reports/                Main retrospective report
-memos/                  Five China deep dives
-site/                   HTML/CSS/JS dashboard
-tests/                  Pytest validation tests
-.github/                CI workflow
-LICENSE                 MIT license
-DISCLAIMER.md           Research/investment disclaimer
-CONTRIBUTING.md         Source/correction policy
-archive/daily/          Archived daily-briefing workflow (local only; not tracked)
+scripts/    build_site.py, serve.sh
+docs/       methodology, projects, landscape, thesis, watchlist, sources
+reports/    main report
+memos/      five China deep dives
+site/       HTML/CSS/JS dashboard
+tests/      pytest validation
+.github/    CI workflow
+LICENSE · DISCLAIMER.md · CONTRIBUTING.md
 ```
-
-## Update cadence
-
-v1.0 is frozen: project scores, trend calls, and failure cases are not updated quarterly. Updates are event-driven—major clinical, order/revenue, IPO/M&A, technical replication, or policy events—and go to the [watchlist](docs/WATCHLIST_3Y.md). The next phase is interviews and data verification for the five deep dives; quarterly reviews will resume only if needed.
-
-## Data, limitations, and safety
-
-- Public, free, traceable sources only; no paid databases or login-walled content.
-- Amounts and dates follow public sources. Undisclosed data is marked as undisclosed; rumors stay in the watchlist.
-- Fund parameters are simulated (RMB 500 million fund). They are not a real fund, nor investment advice.
-- Known biases: free-source coverage, survivor bias, unverified company/media claims, and 2026 deals still in progress. There is no real-time data pipeline.
-- Do not commit `.env` files, API keys, or other secrets. The site does not read them.
-- See [DISCLAIMER.md](DISCLAIMER.md) for the full research/investment disclaimer.
-
-## Next steps
-
-1. Interview and verify data for the five China deep dives: customers, revenue/gross margin, data rights, lab utilization, and valuation.
-2. Track the ten watchlist companies and update on material events.
-3. Replace the simulated fund parameters with real ones when available; only Section 0 of the Thesis needs to change.
-4. Keep the v1.0 scores and trend calls frozen until new evidence justifies a revision.
 
 ## Contributing
 
-Corrections with sources are welcome; see [CONTRIBUTING.md](CONTRIBUTING.md). Do not open a public issue for secrets or sensitive personal data; use GitHub's private security advisory.
+Corrections with sources are welcome; see [CONTRIBUTING.md](CONTRIBUTING.md). For secrets or sensitive personal data, do not open a public issue.
 
 ## License
 
-Code and original content are released under the [MIT License](LICENSE). Third-party source articles remain the property of their publishers; bundled fonts are under the SIL Open Font License 1.1 (see [site/fonts/OFL.txt](site/fonts/OFL.txt)). See [DISCLAIMER.md](DISCLAIMER.md) for the research/investment disclaimer.
+Code and original content are released under the [MIT License](LICENSE). Bundled fonts are under the SIL Open Font License 1.1 (see [site/fonts/OFL.txt](site/fonts/OFL.txt)). Third-party source articles remain the property of their publishers. See [DISCLAIMER.md](DISCLAIMER.md).
 
 ---
 
